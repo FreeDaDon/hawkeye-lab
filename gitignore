@@ -1,0 +1,49 @@
+# OS junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+*.Spotlight-V100
+*.Trashes
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python (in case labs/scripts are added later)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Node (if any front-end experiments are added)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+*.orig
+*.patch
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.7z
+
+# macOS metadata
+*.AppleDouble
+.LSOverride
